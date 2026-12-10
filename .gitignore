@@ -49,3 +49,9 @@ yarn-error.log*
 pnpm-debug.log*
 
 docs/RULES.md
+
+# .NET build output
+bin/
+obj/
+.vs/
+*.user
